@@ -31,6 +31,7 @@ At Farmacia Group:
 Elsewhere:
 
 - [Dusklayer](https://dusklayer.com): a library of web scenes and sections sold as prompts you can rebuild in your own stack
+- [AI security testing](https://darkforgeai.com/ai-security-consulting): penetration tests for AI agents, web apps and APIs through DarkForge AI, using open-weight models and checking every finding by hand
 - [KeyKarams](https://keykarams.com): product page with a three.js viewer and a custom cart that hands off to Shopify
 - [Nyko](https://nyko.app): a private AI assistant that installs as a web app
 
@@ -38,8 +39,8 @@ Elsewhere:
 
 Games:
 
-- **Drain to Orbit**: a first-person incremental game about draining water and automating the work, in Unity, headed for Steam
-- **Heavy Sleeper**: in development
+- [Drain to Orbit](https://darkforgeai.com/work/drain-to-orbit): a storm flooded the launch pit with the rocket still in it. Scoop the water out by hand, then build the pumps, pipes and power to do it for you. Made in Unity, headed for Steam
+- [Heavy Sleeper](https://darkforgeai.com/work/heavy-sleeper): steal a million gold coins from under a sleeping dragon. His breathing is the stealth meter
 
 Everything else:
 
