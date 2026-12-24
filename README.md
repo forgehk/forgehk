@@ -36,7 +36,13 @@ Elsewhere:
 
 ## In progress
 
+Games:
+
 - **Drain to Orbit**: a first-person incremental game about draining water and automating the work, in Unity, headed for Steam
+- **Heavy Sleeper**: in development
+
+Everything else:
+
 - **OBS receiver**: a two-PC streaming setup that shows OBS output on a second machine with as little delay as possible
 - **Desktop AI assistant**: a Windows app that captures the screen and asks an AI model about it
 - [Kormiia](https://kormiia.com): telehealth site for a compounded prescription
