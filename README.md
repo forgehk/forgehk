@@ -34,6 +34,13 @@ Elsewhere:
 - [KeyKarams](https://keykarams.com): product page with a three.js viewer and a custom cart that hands off to Shopify
 - [Nyko](https://nyko.app): a private AI assistant that installs as a web app
 
+## In progress
+
+- **Drain to Orbit**: a first-person incremental game about draining water and automating the work, in Unity, headed for Steam
+- **OBS receiver**: a two-PC streaming setup that shows OBS output on a second machine with as little delay as possible
+- **Desktop AI assistant**: a Windows app that captures the screen and asks an AI model about it
+- [Kormiia](https://kormiia.com): telehealth site for a compounded prescription
+
 ## Smaller projects
 
 **Security**
