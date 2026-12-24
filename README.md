@@ -31,7 +31,7 @@ At Farmacia Group:
 Elsewhere:
 
 - [Dusklayer](https://dusklayer.com): a library of web scenes and sections sold as prompts you can rebuild in your own stack
-- [AI security testing](https://darkforgeai.com/ai-security-consulting): penetration tests for AI agents, web apps and APIs through DarkForge AI, using open-weight models and checking every finding by hand
+- [AI security testing](https://darkforgeai.com/services#security): penetration tests for AI agents, web apps and APIs through DarkForge AI, using open-weight models and checking every finding by hand
 - [KeyKarams](https://keykarams.com): product page with a three.js viewer and a custom cart that hands off to Shopify
 - [Nyko](https://nyko.app): a private AI assistant that installs as a web app
 
